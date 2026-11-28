@@ -2,21 +2,21 @@
   "buckets": {
     "score:90+": {
       "win": 19,
-      "loss": 2,
+      "loss": 3,
       "be": 6,
-      "total": 27
+      "total": 28
     },
     "rsishort:40-49": {
       "win": 13,
-      "loss": 3,
+      "loss": 4,
       "be": 1,
-      "total": 17
+      "total": 18
     },
     "fund:neutral": {
       "win": 26,
-      "loss": 5,
+      "loss": 6,
       "be": 7,
-      "total": 38
+      "total": 39
     },
     "sess:asia_dawn": {
       "win": 11,
@@ -68,9 +68,9 @@
     },
     "sess:asia_day": {
       "win": 7,
-      "loss": 3,
+      "loss": 4,
       "be": 3,
-      "total": 13
+      "total": 14
     },
     "coin:ETH": {
       "win": 4,
@@ -92,15 +92,15 @@
     },
     "coin:XRP": {
       "win": 0,
-      "loss": 1,
+      "loss": 2,
       "be": 0,
-      "total": 1
+      "total": 2
     },
     "coin_side:XRPSHORT": {
       "win": 0,
-      "loss": 1,
+      "loss": 2,
       "be": 0,
-      "total": 1
+      "total": 2
     },
     "rsishort:20-29": {
       "win": 1,
@@ -220,9 +220,9 @@
     },
     "XRP": {
       "win": 0,
-      "loss": 1,
+      "loss": 2,
       "be": 0,
-      "total": 1
+      "total": 2
     },
     "DOGE": {
       "win": 2,
@@ -284,7 +284,14 @@
       "side": "LONG",
       "code": "NORMAL_NOISE",
       "title": "📊 正常波動"
+    },
+    {
+      "ts": 1795906652.5070615,
+      "coin": "XRP",
+      "side": "SHORT",
+      "code": "NORMAL_NOISE",
+      "title": "📊 正常波動"
     }
   ],
-  "updated_at": 1795900035.8800733
+  "updated_at": 1795906651.93693
 }

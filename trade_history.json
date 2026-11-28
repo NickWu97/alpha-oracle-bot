@@ -3559,5 +3559,96 @@
       "atr_pct": 0.301,
       "volatile": false
     }
+  },
+  {
+    "time": "2026-11-29 06:57",
+    "date": "2026-11-29",
+    "order_id": "1795887795-63BD2C40",
+    "coin": "XRP",
+    "side": "SHORT",
+    "entry": 0.9377,
+    "close": 0.9421,
+    "close_type": "SL",
+    "pnl": -0.47,
+    "exit_rr": -1.0,
+    "exit_weight": 1.0,
+    "is_win": false,
+    "is_be": false,
+    "score": 110,
+    "funding_rate": 2.86463607186e-05,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 46.8,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 15,
+      "snr": 5,
+      "pa": 0,
+      "liq": 0,
+      "mom": 5,
+      "mtf": 3,
+      "mtf_desc": "1H=順 / 4H=反",
+      "weekly_penalty": 0,
+      "weekly_trend": "順週線 ✅",
+      "volume": 0,
+      "volume_ratio": 0.64,
+      "obv": 5,
+      "vwap": 0.9468,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.00816,
+      "bb_pct_b": 0.463,
+      "bb_squeeze": false,
+      "bb_score": 0,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD逆向⚠️",
+      "macd_score": -5,
+      "regime": "transitional",
+      "adx": 19.1,
+      "atr_pct": 0.309,
+      "learning_notes": [
+        "score:90+ (n=24, 勝率 75%) → +2",
+        "rsishort:40-49 (n=12, 勝率 75%) → +2",
+        "fund:neutral (n=32, 勝率 69%) → +1",
+        "sess:asia_dawn (n=8, 勝率 88%) → +2",
+        "🧬 KNN：10 筆最相似訊號 → 勝 8 / 敗 2 (勝率 80%)",
+        "KNN 高勝率 → +5"
+      ],
+      "learning_adjust": 12
+    },
+    "features": {
+      "score": 110.0,
+      "rsi": 46.8,
+      "atr_pct": 0.309,
+      "funding": 0.028646360718599998,
+      "vol_ratio": 0.64,
+      "adx": 19.1,
+      "mtf_h1": 1.0,
+      "mtf_h4": 0.0,
+      "side": 0.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 43.4
+      },
+      "4H": {
+        "supertrend": 1,
+        "trend": "up",
+        "rsi": 49.2
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 31.0
+      }
+    },
+    "regime": {
+      "regime": "transitional",
+      "adx": 19.1,
+      "atr_pct": 0.309,
+      "volatile": false
+    }
   }
 ]
