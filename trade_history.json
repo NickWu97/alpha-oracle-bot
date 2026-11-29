@@ -3650,5 +3650,101 @@
       "atr_pct": 0.309,
       "volatile": false
     }
+  },
+  {
+    "time": "2026-11-29 09:59",
+    "date": "2026-11-29",
+    "order_id": "1795906647-72B182A5",
+    "coin": "LINK",
+    "side": "SHORT",
+    "entry": 9.05,
+    "close": 8.9871,
+    "close_type": "TP1",
+    "pnl": 0.7,
+    "exit_rr": 1.5,
+    "exit_weight": 0.3,
+    "is_win": true,
+    "is_be": false,
+    "score": 99,
+    "funding_rate": 2.4436546109e-05,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 46.3,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 15,
+      "snr": 5,
+      "pa": 5,
+      "liq": 0,
+      "mom": 0,
+      "mtf": 3,
+      "mtf_desc": "1H=順 / 4H=反",
+      "weekly_penalty": 0,
+      "weekly_trend": "順週線 ✅",
+      "volume": 0,
+      "volume_ratio": 0.68,
+      "obv": -6,
+      "obv_warn": "⚠️ OBV與方向背離",
+      "vwap": 9.2859,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.01362,
+      "bb_pct_b": 0.511,
+      "bb_squeeze": false,
+      "bb_score": 0,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD逆向⚠️",
+      "macd_score": -5,
+      "regime": "trend",
+      "adx": 31.9,
+      "atr_pct": 0.309,
+      "adx_bonus": 4,
+      "learning_notes": [
+        "score:90+ (n=27, 勝率 70%) → +2",
+        "rsishort:40-49 (n=17, 勝率 76%) → +2",
+        "fund:neutral (n=38, 勝率 68%) → +1",
+        "🧬 KNN：10 筆最相似訊號 → 勝 7 / 敗 2 (勝率 70%)",
+        "KNN 中高勝率 → +3"
+      ],
+      "learning_adjust": 8,
+      "tp_adjust_notes": [
+        "TP2 8.9243→9.0090（支撐 8.9910）",
+        "TP3 8.8404→9.0090（支撐 8.9910）"
+      ]
+    },
+    "features": {
+      "score": 99.0,
+      "rsi": 46.3,
+      "atr_pct": 0.309,
+      "funding": 0.024436546109,
+      "vol_ratio": 0.68,
+      "adx": 31.9,
+      "mtf_h1": 1.0,
+      "mtf_h4": 0.0,
+      "side": 0.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 32.2
+      },
+      "4H": {
+        "supertrend": 1,
+        "trend": "up",
+        "rsi": 46.4
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 37.6
+      }
+    },
+    "regime": {
+      "regime": "trend",
+      "adx": 31.9,
+      "atr_pct": 0.309,
+      "volatile": false
+    }
   }
 ]

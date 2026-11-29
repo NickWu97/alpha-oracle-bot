@@ -87,8 +87,8 @@
     "hit_tp3": false,
     "activated_at": 1795857694.8162143,
     "entry_message_id": 15878,
-    "last_checked_ts": 1795905000.0,
-    "current_price": 70.54
+    "last_checked_ts": 1795916700.0,
+    "current_price": 70.45
   },
   "ETH-USDT-SWAPSHORT1795906644-6B77F75B": {
     "instId": "ETH-USDT-SWAP",
@@ -178,15 +178,15 @@
     "hit_tp3": false,
     "activated_at": 1795906644.2039146,
     "entry_message_id": 15911,
-    "last_checked_ts": 1795906644.2039146,
-    "current_price": 1646.06
+    "last_checked_ts": 1795916700.0,
+    "current_price": 1641.78
   },
   "LINK-USDT-SWAPSHORT1795906647-72B182A5": {
     "instId": "LINK-USDT-SWAP",
     "side": "SHORT",
     "tf": "15m",
     "entry": 9.05,
-    "sl": 9.0919,
+    "sl": 9.05,
     "tp1": 8.9871,
     "tp2": 9.009,
     "tp3": 9.009,
@@ -265,13 +265,13 @@
     "created": 1795906647.8476284,
     "expires": 1795993047.8476286,
     "order_id": "1795906647-72B182A5",
-    "status": "ACTIVE",
-    "hit_tp1": false,
+    "status": "BE",
+    "hit_tp1": true,
     "hit_tp2": false,
     "hit_tp3": false,
     "activated_at": 1795906647.847652,
     "entry_message_id": 15912,
-    "last_checked_ts": 1795906647.847652,
-    "current_price": 9.05
+    "last_checked_ts": 1795916700.0,
+    "current_price": 9.034
   }
 }
