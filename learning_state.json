@@ -1,22 +1,22 @@
 {
   "buckets": {
     "score:90+": {
-      "win": 23,
-      "loss": 5,
+      "win": 25,
+      "loss": 7,
       "be": 8,
-      "total": 36
+      "total": 40
     },
     "rsishort:40-49": {
       "win": 14,
-      "loss": 5,
+      "loss": 7,
       "be": 2,
-      "total": 21
+      "total": 23
     },
     "fund:neutral": {
-      "win": 30,
-      "loss": 8,
+      "win": 32,
+      "loss": 10,
       "be": 9,
-      "total": 47
+      "total": 51
     },
     "sess:asia_dawn": {
       "win": 11,
@@ -67,10 +67,10 @@
       "total": 4
     },
     "sess:asia_day": {
-      "win": 8,
-      "loss": 4,
+      "win": 10,
+      "loss": 6,
       "be": 4,
-      "total": 16
+      "total": 20
     },
     "coin:ETH": {
       "win": 4,
@@ -109,10 +109,10 @@
       "total": 2
     },
     "coin:DOGE": {
-      "win": 2,
+      "win": 4,
       "loss": 1,
       "be": 2,
-      "total": 5
+      "total": 7
     },
     "coin_side:DOGESHORT": {
       "win": 2,
@@ -182,15 +182,15 @@
     },
     "coin:LINK": {
       "win": 4,
-      "loss": 0,
+      "loss": 1,
       "be": 1,
-      "total": 5
+      "total": 6
     },
     "coin_side:LINKSHORT": {
       "win": 4,
-      "loss": 0,
+      "loss": 1,
       "be": 1,
-      "total": 5
+      "total": 6
     },
     "rsishort:50-59": {
       "win": 3,
@@ -218,15 +218,27 @@
     },
     "coin:AVAX": {
       "win": 3,
-      "loss": 0,
+      "loss": 1,
       "be": 0,
-      "total": 3
+      "total": 4
     },
     "coin_side:AVAXSHORT": {
       "win": 3,
+      "loss": 1,
+      "be": 0,
+      "total": 4
+    },
+    "rsilong:40-49": {
+      "win": 2,
       "loss": 0,
       "be": 0,
-      "total": 3
+      "total": 2
+    },
+    "coin_side:DOGELONG": {
+      "win": 2,
+      "loss": 0,
+      "be": 0,
+      "total": 2
     }
   },
   "by_coin": {
@@ -261,10 +273,10 @@
       "total": 2
     },
     "DOGE": {
-      "win": 2,
+      "win": 4,
       "loss": 1,
       "be": 2,
-      "total": 5
+      "total": 7
     },
     "NEAR": {
       "win": 3,
@@ -280,9 +292,9 @@
     },
     "LINK": {
       "win": 4,
-      "loss": 0,
+      "loss": 1,
       "be": 1,
-      "total": 5
+      "total": 6
     },
     "ADA": {
       "win": 0,
@@ -292,9 +304,9 @@
     },
     "AVAX": {
       "win": 3,
-      "loss": 0,
+      "loss": 1,
       "be": 0,
-      "total": 3
+      "total": 4
     }
   },
   "loss_reasons": [
@@ -360,7 +372,21 @@
       "side": "SHORT",
       "code": "NORMAL_NOISE",
       "title": "📊 正常波動"
+    },
+    {
+      "ts": 1796077517.4250746,
+      "coin": "AVAX",
+      "side": "SHORT",
+      "code": "NORMAL_NOISE",
+      "title": "📊 正常波動"
+    },
+    {
+      "ts": 1796077519.1079345,
+      "coin": "LINK",
+      "side": "SHORT",
+      "code": "AGAINST_MOMENTUM",
+      "title": "💪 持續反向動能"
     }
   ],
-  "updated_at": 1796029583.5865257
+  "updated_at": 1796077539.8813486
 }
