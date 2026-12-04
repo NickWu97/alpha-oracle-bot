@@ -1,10 +1,10 @@
 {
   "buckets": {
     "score:90+": {
-      "win": 27,
-      "loss": 10,
-      "be": 9,
-      "total": 46
+      "win": 28,
+      "loss": 11,
+      "be": 10,
+      "total": 49
     },
     "rsishort:40-49": {
       "win": 14,
@@ -13,16 +13,16 @@
       "total": 25
     },
     "fund:neutral": {
-      "win": 34,
-      "loss": 13,
-      "be": 10,
-      "total": 57
+      "win": 35,
+      "loss": 14,
+      "be": 11,
+      "total": 60
     },
     "sess:asia_dawn": {
-      "win": 11,
-      "loss": 2,
-      "be": 3,
-      "total": 16
+      "win": 12,
+      "loss": 3,
+      "be": 4,
+      "total": 19
     },
     "coin:BTC": {
       "win": 4,
@@ -38,9 +38,9 @@
     },
     "rsishort:30-39": {
       "win": 9,
-      "loss": 0,
+      "loss": 1,
       "be": 6,
-      "total": 15
+      "total": 16
     },
     "coin:SOL": {
       "win": 5,
@@ -92,15 +92,15 @@
     },
     "coin:XRP": {
       "win": 0,
-      "loss": 2,
+      "loss": 3,
       "be": 0,
-      "total": 2
+      "total": 3
     },
     "coin_side:XRPSHORT": {
       "win": 0,
-      "loss": 2,
+      "loss": 3,
       "be": 0,
-      "total": 2
+      "total": 3
     },
     "rsishort:20-29": {
       "win": 1,
@@ -151,16 +151,16 @@
       "total": 5
     },
     "coin:NEAR": {
-      "win": 4,
+      "win": 5,
       "loss": 0,
-      "be": 1,
-      "total": 5
+      "be": 2,
+      "total": 7
     },
     "coin_side:NEARLONG": {
-      "win": 4,
+      "win": 5,
       "loss": 0,
-      "be": 1,
-      "total": 5
+      "be": 2,
+      "total": 7
     },
     "coin:DOT": {
       "win": 3,
@@ -229,10 +229,10 @@
       "total": 5
     },
     "rsilong:40-49": {
-      "win": 3,
+      "win": 4,
       "loss": 0,
-      "be": 0,
-      "total": 3
+      "be": 1,
+      "total": 5
     },
     "coin_side:DOGELONG": {
       "win": 3,
@@ -268,9 +268,9 @@
     },
     "XRP": {
       "win": 0,
-      "loss": 2,
+      "loss": 3,
       "be": 0,
-      "total": 2
+      "total": 3
     },
     "DOGE": {
       "win": 5,
@@ -279,10 +279,10 @@
       "total": 8
     },
     "NEAR": {
-      "win": 4,
+      "win": 5,
       "loss": 0,
-      "be": 1,
-      "total": 5
+      "be": 2,
+      "total": 7
     },
     "DOT": {
       "win": 3,
@@ -407,7 +407,14 @@
       "side": "SHORT",
       "code": "VOL_SPIKE",
       "title": "🌪 波動率激增"
+    },
+    {
+      "ts": 1796400036.8365786,
+      "coin": "XRP",
+      "side": "SHORT",
+      "code": "NORMAL_NOISE",
+      "title": "📊 正常波動"
     }
   ],
-  "updated_at": 1796294610.9733434
+  "updated_at": 1796400065.9781384
 }
