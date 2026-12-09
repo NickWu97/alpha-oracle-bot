@@ -6284,5 +6284,379 @@
       "atr_pct": 0.718,
       "volatile": false
     }
+  },
+  {
+    "time": "2026-12-09 12:39",
+    "date": "2026-12-09",
+    "order_id": "1796782204-E2E7F7EE",
+    "coin": "BTC",
+    "side": "LONG",
+    "entry": 47588.9,
+    "close": 47244.1409,
+    "close_type": "SL",
+    "pnl": -0.72,
+    "exit_rr": -1.0,
+    "exit_weight": 1.0,
+    "is_win": false,
+    "is_be": false,
+    "score": 101,
+    "funding_rate": -6.5224991715e-06,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 60.4,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 0,
+      "snr": 5,
+      "pa": 0,
+      "liq": 0,
+      "mom": 5,
+      "mtf": 3,
+      "mtf_desc": "1H=順 / 4H=反",
+      "weekly_penalty": -12,
+      "weekly_trend": "逆週線",
+      "volume": 8,
+      "volume_ratio": 2.39,
+      "obv": 5,
+      "vwap": 46683.3541,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.00711,
+      "bb_pct_b": 1.206,
+      "bb_squeeze": true,
+      "bb_score": 8,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD金叉✅",
+      "macd_score": 8,
+      "regime": "range",
+      "adx": 16.5,
+      "atr_pct": 0.482,
+      "learning_notes": [
+        "coin:BTC (n=6, 勝率 67%) → +1",
+        "🧬 KNN：10 筆最相似訊號 → 勝 6 / 敗 4 (勝率 60%)"
+      ],
+      "learning_adjust": 1,
+      "tp_adjust_notes": [
+        "TP1 48106.0386→47598.9737（阻力 47694.3624）",
+        "TP2 48623.1773→47598.9737（阻力 47694.3624）",
+        "TP3 49312.6955→47598.9737（阻力 47694.3624）"
+      ]
+    },
+    "features": {
+      "score": 101.0,
+      "rsi": 60.4,
+      "atr_pct": 0.482,
+      "funding": -0.006522499171499999,
+      "vol_ratio": 2.39,
+      "adx": 16.5,
+      "mtf_h1": 1.0,
+      "mtf_h4": 0.0,
+      "side": 1.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": 1,
+        "trend": "up",
+        "rsi": 56.4
+      },
+      "4H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 46.4
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 23.6
+      }
+    },
+    "regime": {
+      "regime": "range",
+      "adx": 16.5,
+      "atr_pct": 0.482,
+      "volatile": false
+    }
+  },
+  {
+    "time": "2026-12-09 12:39",
+    "date": "2026-12-09",
+    "order_id": "1796782213-603CA209",
+    "coin": "LINK",
+    "side": "SHORT",
+    "entry": 7.252,
+    "close": 7.2374,
+    "close_type": "TP1",
+    "pnl": 0.2,
+    "exit_rr": 1.5,
+    "exit_weight": 0.3,
+    "is_win": true,
+    "is_be": false,
+    "score": 117,
+    "funding_rate": -5.18709207759e-05,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 40.2,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 0,
+      "snr": 5,
+      "pa": 0,
+      "liq": 0,
+      "mom": 5,
+      "mtf": 15,
+      "mtf_desc": "1H=順 / 4H=順",
+      "weekly_penalty": 0,
+      "weekly_trend": "順週線 ✅",
+      "volume": 5,
+      "volume_ratio": 1.71,
+      "obv": 5,
+      "vwap": 7.4739,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.01723,
+      "bb_pct_b": 0.246,
+      "bb_squeeze": false,
+      "bb_score": 0,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD順向",
+      "macd_score": 4,
+      "regime": "trend",
+      "adx": 30.1,
+      "atr_pct": 0.472,
+      "adx_bonus": 4,
+      "learning_notes": [
+        "rsishort:40-49 (n=28, 勝率 61%) → +1",
+        "🧬 KNN：10 筆最相似訊號 → 勝 7 / 敗 2 (勝率 70%)",
+        "KNN 中高勝率 → +3"
+      ],
+      "learning_adjust": 4,
+      "tp_adjust_notes": [
+        "TP1 7.1748→7.2374（支撐 7.2230）",
+        "TP2 7.0976→7.2374（支撐 7.2230）",
+        "TP3 6.9946→7.2374（支撐 7.2230）"
+      ]
+    },
+    "features": {
+      "score": 117.0,
+      "rsi": 40.2,
+      "atr_pct": 0.472,
+      "funding": -0.0518709207759,
+      "vol_ratio": 1.71,
+      "adx": 30.1,
+      "mtf_h1": 1.0,
+      "mtf_h4": 1.0,
+      "side": 0.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.1
+      },
+      "4H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 35.8
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.1
+      }
+    },
+    "regime": {
+      "regime": "trend",
+      "adx": 30.1,
+      "atr_pct": 0.472,
+      "volatile": false
+    }
+  },
+  {
+    "time": "2026-12-09 12:39",
+    "date": "2026-12-09",
+    "order_id": "1796782213-603CA209",
+    "coin": "LINK",
+    "side": "SHORT",
+    "entry": 7.252,
+    "close": 7.2374,
+    "close_type": "TP2",
+    "pnl": 0.2,
+    "exit_rr": 3.0,
+    "exit_weight": 0.3,
+    "is_win": true,
+    "is_be": false,
+    "score": 117,
+    "funding_rate": -5.18709207759e-05,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 40.2,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 0,
+      "snr": 5,
+      "pa": 0,
+      "liq": 0,
+      "mom": 5,
+      "mtf": 15,
+      "mtf_desc": "1H=順 / 4H=順",
+      "weekly_penalty": 0,
+      "weekly_trend": "順週線 ✅",
+      "volume": 5,
+      "volume_ratio": 1.71,
+      "obv": 5,
+      "vwap": 7.4739,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.01723,
+      "bb_pct_b": 0.246,
+      "bb_squeeze": false,
+      "bb_score": 0,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD順向",
+      "macd_score": 4,
+      "regime": "trend",
+      "adx": 30.1,
+      "atr_pct": 0.472,
+      "adx_bonus": 4,
+      "learning_notes": [
+        "rsishort:40-49 (n=28, 勝率 61%) → +1",
+        "🧬 KNN：10 筆最相似訊號 → 勝 7 / 敗 2 (勝率 70%)",
+        "KNN 中高勝率 → +3"
+      ],
+      "learning_adjust": 4,
+      "tp_adjust_notes": [
+        "TP1 7.1748→7.2374（支撐 7.2230）",
+        "TP2 7.0976→7.2374（支撐 7.2230）",
+        "TP3 6.9946→7.2374（支撐 7.2230）"
+      ]
+    },
+    "features": {
+      "score": 117.0,
+      "rsi": 40.2,
+      "atr_pct": 0.472,
+      "funding": -0.0518709207759,
+      "vol_ratio": 1.71,
+      "adx": 30.1,
+      "mtf_h1": 1.0,
+      "mtf_h4": 1.0,
+      "side": 0.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.1
+      },
+      "4H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 35.8
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.1
+      }
+    },
+    "regime": {
+      "regime": "trend",
+      "adx": 30.1,
+      "atr_pct": 0.472,
+      "volatile": false
+    }
+  },
+  {
+    "time": "2026-12-09 12:40",
+    "date": "2026-12-09",
+    "order_id": "1796782213-603CA209",
+    "coin": "LINK",
+    "side": "SHORT",
+    "entry": 7.252,
+    "close": 7.2374,
+    "close_type": "TP3",
+    "pnl": 0.2,
+    "exit_rr": 5.0,
+    "exit_weight": 0.4,
+    "is_win": true,
+    "is_be": false,
+    "score": 117,
+    "funding_rate": -5.18709207759e-05,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 40.2,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 0,
+      "snr": 5,
+      "pa": 0,
+      "liq": 0,
+      "mom": 5,
+      "mtf": 15,
+      "mtf_desc": "1H=順 / 4H=順",
+      "weekly_penalty": 0,
+      "weekly_trend": "順週線 ✅",
+      "volume": 5,
+      "volume_ratio": 1.71,
+      "obv": 5,
+      "vwap": 7.4739,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.01723,
+      "bb_pct_b": 0.246,
+      "bb_squeeze": false,
+      "bb_score": 0,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD順向",
+      "macd_score": 4,
+      "regime": "trend",
+      "adx": 30.1,
+      "atr_pct": 0.472,
+      "adx_bonus": 4,
+      "learning_notes": [
+        "rsishort:40-49 (n=28, 勝率 61%) → +1",
+        "🧬 KNN：10 筆最相似訊號 → 勝 7 / 敗 2 (勝率 70%)",
+        "KNN 中高勝率 → +3"
+      ],
+      "learning_adjust": 4,
+      "tp_adjust_notes": [
+        "TP1 7.1748→7.2374（支撐 7.2230）",
+        "TP2 7.0976→7.2374（支撐 7.2230）",
+        "TP3 6.9946→7.2374（支撐 7.2230）"
+      ]
+    },
+    "features": {
+      "score": 117.0,
+      "rsi": 40.2,
+      "atr_pct": 0.472,
+      "funding": -0.0518709207759,
+      "vol_ratio": 1.71,
+      "adx": 30.1,
+      "mtf_h1": 1.0,
+      "mtf_h4": 1.0,
+      "side": 0.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.1
+      },
+      "4H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 35.8
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.1
+      }
+    },
+    "regime": {
+      "regime": "trend",
+      "adx": 30.1,
+      "atr_pct": 0.472,
+      "volatile": false
+    }
   }
 ]
