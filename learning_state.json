@@ -2,9 +2,9 @@
   "buckets": {
     "score:90+": {
       "win": 35,
-      "loss": 13,
+      "loss": 14,
       "be": 11,
-      "total": 59
+      "total": 60
     },
     "rsishort:40-49": {
       "win": 20,
@@ -14,9 +14,9 @@
     },
     "fund:neutral": {
       "win": 42,
-      "loss": 16,
+      "loss": 17,
       "be": 12,
-      "total": 70
+      "total": 71
     },
     "sess:asia_dawn": {
       "win": 12,
@@ -38,9 +38,9 @@
     },
     "rsishort:30-39": {
       "win": 9,
-      "loss": 1,
+      "loss": 2,
       "be": 6,
-      "total": 16
+      "total": 17
     },
     "coin:SOL": {
       "win": 8,
@@ -56,15 +56,15 @@
     },
     "coin:BNB": {
       "win": 3,
-      "loss": 1,
+      "loss": 2,
       "be": 3,
-      "total": 7
+      "total": 8
     },
     "coin_side:BNBSHORT": {
       "win": 3,
-      "loss": 0,
+      "loss": 1,
       "be": 3,
-      "total": 6
+      "total": 7
     },
     "sess:asia_day": {
       "win": 15,
@@ -176,9 +176,9 @@
     },
     "sess:europe": {
       "win": 5,
-      "loss": 5,
+      "loss": 6,
       "be": 2,
-      "total": 12
+      "total": 13
     },
     "coin:LINK": {
       "win": 7,
@@ -262,9 +262,9 @@
     },
     "BNB": {
       "win": 3,
-      "loss": 1,
+      "loss": 2,
       "be": 3,
-      "total": 7
+      "total": 8
     },
     "ETH": {
       "win": 4,
@@ -434,7 +434,14 @@
       "side": "LONG",
       "code": "INSUFFICIENT",
       "title": "📋 資料不足"
+    },
+    {
+      "ts": 1796888858.1027029,
+      "coin": "BNB",
+      "side": "SHORT",
+      "code": "INSUFFICIENT",
+      "title": "📋 資料不足"
     }
   ],
-  "updated_at": 1796791203.5120862
+  "updated_at": 1796888857.6052918
 }
