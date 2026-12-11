@@ -6751,5 +6751,95 @@
       "atr_pct": 0.439,
       "volatile": false
     }
+  },
+  {
+    "time": "2026-12-11 08:44",
+    "date": "2026-12-11",
+    "order_id": "1796937775-102215C9",
+    "coin": "BTC",
+    "side": "SHORT",
+    "entry": 47233.9,
+    "close": 46690.3329,
+    "close_type": "TP1",
+    "pnl": 1.15,
+    "exit_rr": 1.5,
+    "exit_weight": 0.3,
+    "is_win": true,
+    "is_be": false,
+    "score": 112,
+    "funding_rate": 3.51980675684e-05,
+    "detail": {
+      "trend": 30,
+      "rsi_value": 42.3,
+      "rsi": 15,
+      "ob": 20,
+      "fvg": 0,
+      "snr": 5,
+      "pa": 0,
+      "liq": 0,
+      "mom": 5,
+      "mtf": 15,
+      "mtf_desc": "1H=順 / 4H=順",
+      "weekly_penalty": 0,
+      "weekly_trend": "順週線 ✅",
+      "volume": 0,
+      "volume_ratio": 0.91,
+      "obv": 5,
+      "vwap": 48424.0709,
+      "vwap_score": 5,
+      "bb_bandwidth": 0.00642,
+      "bb_pct_b": 0.278,
+      "bb_squeeze": true,
+      "bb_score": 8,
+      "rsi_div": "none",
+      "rsi_div_score": 0,
+      "macd": "MACD逆向⚠️",
+      "macd_score": -5,
+      "regime": "transitional",
+      "adx": 22.7,
+      "atr_pct": 0.509,
+      "learning_notes": [
+        "rsishort:40-49 (n=31, 勝率 65%) → +1",
+        "sess:asia_dawn (n=19, 勝率 63%) → +1",
+        "coin_side:BTCSHORT (n=5, 勝率 80%) → +2",
+        "🧬 KNN：10 筆最相似訊號 → 勝 8 / 敗 2 (勝率 80%)",
+        "KNN 高勝率 → +5"
+      ],
+      "learning_adjust": 9
+    },
+    "features": {
+      "score": 112.0,
+      "rsi": 42.3,
+      "atr_pct": 0.509,
+      "funding": 0.0351980675684,
+      "vol_ratio": 0.91,
+      "adx": 22.7,
+      "mtf_h1": 1.0,
+      "mtf_h4": 1.0,
+      "side": 0.0
+    },
+    "mtf": {
+      "1H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 36.5
+      },
+      "4H": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 43.8
+      },
+      "1W": {
+        "supertrend": -1,
+        "trend": "down",
+        "rsi": 23.6
+      }
+    },
+    "regime": {
+      "regime": "transitional",
+      "adx": 22.7,
+      "atr_pct": 0.509,
+      "volatile": false
+    }
   }
 ]
